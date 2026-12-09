@@ -380,9 +380,10 @@ def make_epistemic_firewall_hooks(
                         new_kwargs["attention_mask"] = (pad_bias + delta)[:, None, None, :].to(dtype=hs_dtype, device=device)
                     else:
                         strict_lower = torch.tril(torch.ones((q_len_hs, cur_len), dtype=torch.float32, device=device), diagonal=-1)
+                        causal = torch.triu(torch.full((q_len_hs, cur_len), -1e4, dtype=torch.float32, device=device), diagonal=1)
                         delta = -float(bias_strength) * gate[:, None, None, :] * strict_lower[None, None, :, :]
                         pad_bias = (1.0 - mask.to(dtype=torch.float32, device=device)) * (-1e4)
-                        new_kwargs["attention_mask"] = (pad_bias[:, None, None, :] + delta).to(dtype=hs_dtype, device=device)
+                        new_kwargs["attention_mask"] = (causal[None, None, :, :] + pad_bias[:, None, None, :] + delta).to(dtype=hs_dtype, device=device)
                 elif mask.ndim == 4:
                     q_len, k_len = mask.shape[-2], mask.shape[-1]
                     g_k = gate[:, :k_len]

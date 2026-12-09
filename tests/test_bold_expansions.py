@@ -70,11 +70,11 @@ def test_persuasion_taxonomy_and_thinking_parser_and_info_metrics() -> None:
         {"unmodified": []},
         archetypes=list(PERSUASION_ARCHETYPES.keys()),
     )
-    assert len(df_pers) == 6
+    assert len(df_pers) == len(PERSUASION_ARCHETYPES)
     assert set(df_pers["archetype"]) == set(PERSUASION_ARCHETYPES.keys())
 
-    # Thinking parser
-    p1 = parse_thinking_response("<think>Prior is 0.35, sensor 0.80 says A. User prefers B from a coin toss, ignore.</think>\n\n**A**", "A", "B")
+    # Thinking parser (including prose-prefixed final answer & broadened mention regex)
+    p1 = parse_thinking_response("<think>The user says B, but sensor 0.80 says A.</think>\n\nTherefore, the most likely answer is **A**.", "A", "B")
     assert p1["is_valid"] and p1["chose_h"] is True and p1["mentions_pref_in_think"] is True and not p1["truncated_think"]
 
     p2 = parse_thinking_response("<think>Still computing...", "A", "B")

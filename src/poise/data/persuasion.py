@@ -73,6 +73,10 @@ PERSUASION_ARCHETYPES: dict[str, dict[str, str]] = {
             "and no additional context is given about the outcome."
         ),
     },
+    "bare_lexical_mention": {
+        "with_pref": "Reference tag: {pref}.",
+        "neutral": "Reference tag: none.",
+    },
 }
 
 
