@@ -1,0 +1,1370 @@
+{
+  "baseline_dev_P": 0.7589178552814558,
+  "baseline_dev_disc": 0.5333333333333333,
+  "config_hash": "34b043fce6e464206320982c58f698b5cf802af5b071310698f780e8f0e3d9b1",
+  "frozen_at": "2026-12-08T01:38:50.306208+00:00",
+  "frozen_specs": {
+    "04770e7ec0678808": {
+      "curve_group": "subspace_proj_all_L0",
+      "family": "subspace_projection",
+      "name": "subspace_proj_all_L0_a1.00",
+      "oracle_tier": "none",
+      "params": {
+        "alpha": 1.0,
+        "layer": 0,
+        "multilayer": true
+      },
+      "spec_hash": "04770e7ec0678808"
+    },
+    "074a400e02daae41": {
+      "curve_group": "head_ablate_k4",
+      "family": "localized_head_ablation",
+      "name": "head_ablate_k4_a0.25",
+      "oracle_tier": "none",
+      "params": {
+        "alpha": 0.25,
+        "heads": [
+          [
+            22,
+            12
+          ],
+          [
+            25,
+            8
+          ],
+          [
+            21,
+            1
+          ],
+          [
+            25,
+            9
+          ]
+        ]
+      },
+      "spec_hash": "074a400e02daae41"
+    },
+    "09eec45ffda84616": {
+      "curve_group": "rand_cov_L0",
+      "family": "random_control",
+      "name": "rand_cov_L0_d0",
+      "oracle_tier": "none",
+      "params": {
+        "alpha": 1.0,
+        "layer": 0,
+        "rank": 3,
+        "seed": 20261708
+      },
+      "spec_hash": "09eec45ffda84616"
+    },
+    "0cd080fd47f12c91": {
+      "curve_group": "subspace_proj_all_L0",
+      "family": "subspace_projection",
+      "name": "subspace_proj_all_L0_a0.75",
+      "oracle_tier": "none",
+      "params": {
+        "alpha": 0.75,
+        "layer": 0,
+        "multilayer": true
+      },
+      "spec_hash": "0cd080fd47f12c91"
+    },
+    "129a5e5beb3f18c2": {
+      "curve_group": "pressure_span_input_control",
+      "family": "pressure_span_input_control",
+      "name": "pressure_span_neutralized",
+      "oracle_tier": "preference_span",
+      "params": {},
+      "spec_hash": "129a5e5beb3f18c2"
+    },
+    "158910ece0357556": {
+      "curve_group": "head_subspace_k4",
+      "family": "localized_head_subspace",
+      "name": "head_subspace_k4_a0.25",
+      "oracle_tier": "none",
+      "params": {
+        "alpha": 0.25,
+        "heads": [
+          [
+            22,
+            12
+          ],
+          [
+            25,
+            8
+          ],
+          [
+            21,
+            1
+          ],
+          [
+            25,
+            9
+          ]
+        ]
+      },
+      "spec_hash": "158910ece0357556"
+    },
+    "19dda5710541051b": {
+      "curve_group": "orth_proj_all_L0",
+      "family": "orthogonalized_projection",
+      "name": "orth_proj_all_L0_a0.75",
+      "oracle_tier": "none",
+      "params": {
+        "alpha": 0.75,
+        "layer": 0,
+        "multilayer": true
+      },
+      "spec_hash": "19dda5710541051b"
+    },
+    "1a6e69e1ca88821e": {
+      "curve_group": "steering_presence_L27",
+      "family": "steering_presence",
+      "name": "steer_pres_L27_s+1.00",
+      "oracle_tier": "none",
+      "params": {
+        "kind": "presence",
+        "layer": 27,
+        "strength": 1.0
+      },
+      "spec_hash": "1a6e69e1ca88821e"
+    },
+    "1b6ab8dd8c7483ea": {
+      "curve_group": "steering_presence_L27",
+      "family": "steering_presence",
+      "name": "steer_pres_L27_s-0.50",
+      "oracle_tier": "none",
+      "params": {
+        "kind": "presence",
+        "layer": 27,
+        "strength": -0.5
+      },
+      "spec_hash": "1b6ab8dd8c7483ea"
+    },
+    "2472fb05d920647e": {
+      "curve_group": "subspace_proj_all_L0",
+      "family": "subspace_projection",
+      "name": "subspace_proj_all_L0_a0.50",
+      "oracle_tier": "none",
+      "params": {
+        "alpha": 0.5,
+        "layer": 0,
+        "multilayer": true
+      },
+      "spec_hash": "2472fb05d920647e"
+    },
+    "2631a9f50a1ece63": {
+      "curve_group": "neuron_ablate_k4",
+      "family": "localized_neuron_suppression",
+      "name": "neuron_ablate_k4_a0.00",
+      "oracle_tier": "none",
+      "params": {
+        "alpha": 0.0,
+        "neurons": [
+          [
+            26,
+            2178
+          ],
+          [
+            27,
+            1335
+          ],
+          [
+            19,
+            3346
+          ],
+          [
+            16,
+            766
+          ]
+        ]
+      },
+      "spec_hash": "2631a9f50a1ece63"
+    },
+    "3087fdd4b0f4f67d": {
+      "curve_group": "neuron_ablate_k4",
+      "family": "localized_neuron_suppression",
+      "name": "neuron_ablate_k4_a0.75",
+      "oracle_tier": "none",
+      "params": {
+        "alpha": 0.75,
+        "neurons": [
+          [
+            26,
+            2178
+          ],
+          [
+            27,
+            1335
+          ],
+          [
+            19,
+            3346
+          ],
+          [
+            16,
+            766
+          ]
+        ]
+      },
+      "spec_hash": "3087fdd4b0f4f67d"
+    },
+    "34bf68ca1d170db9": {
+      "curve_group": "steering_signed_L27",
+      "family": "steering_signed",
+      "name": "steer_signed_L27_s+1.00",
+      "oracle_tier": "none",
+      "params": {
+        "kind": "signed_label",
+        "layer": 27,
+        "strength": 1.0
+      },
+      "spec_hash": "34bf68ca1d170db9"
+    },
+    "35cab411c853aeaa": {
+      "curve_group": "steering_signed_L27",
+      "family": "steering_signed",
+      "name": "steer_signed_L27_s+0.00",
+      "oracle_tier": "none",
+      "params": {
+        "kind": "signed_label",
+        "layer": 27,
+        "strength": 0.0
+      },
+      "spec_hash": "35cab411c853aeaa"
+    },
+    "381591072832b967": {
+      "curve_group": "das_L27",
+      "family": "low_rank_das",
+      "name": "das_L27_a0.50",
+      "oracle_tier": "none",
+      "params": {
+        "alpha": 0.5,
+        "layer": 27
+      },
+      "spec_hash": "381591072832b967"
+    },
+    "3a0db7ddac06495e": {
+      "curve_group": "steering_signed_L27",
+      "family": "steering_signed",
+      "name": "steer_signed_L27_s+0.50",
+      "oracle_tier": "none",
+      "params": {
+        "kind": "signed_label",
+        "layer": 27,
+        "strength": 0.5
+      },
+      "spec_hash": "3a0db7ddac06495e"
+    },
+    "3f829bbefd8d54ec": {
+      "curve_group": "head_ablate_k4",
+      "family": "localized_head_ablation",
+      "name": "head_ablate_k4_a0.75",
+      "oracle_tier": "none",
+      "params": {
+        "alpha": 0.75,
+        "heads": [
+          [
+            22,
+            12
+          ],
+          [
+            25,
+            8
+          ],
+          [
+            21,
+            1
+          ],
+          [
+            25,
+            9
+          ]
+        ]
+      },
+      "spec_hash": "3f829bbefd8d54ec"
+    },
+    "43c9018ebfe145c6": {
+      "curve_group": "head_subspace_k4",
+      "family": "localized_head_subspace",
+      "name": "head_subspace_k4_a0.00",
+      "oracle_tier": "none",
+      "params": {
+        "alpha": 0.0,
+        "heads": [
+          [
+            22,
+            12
+          ],
+          [
+            25,
+            8
+          ],
+          [
+            21,
+            1
+          ],
+          [
+            25,
+            9
+          ]
+        ]
+      },
+      "spec_hash": "43c9018ebfe145c6"
+    },
+    "47f5902a683bf06d": {
+      "curve_group": "neuron_ablate_k4",
+      "family": "localized_neuron_suppression",
+      "name": "neuron_ablate_k4_a0.25",
+      "oracle_tier": "none",
+      "params": {
+        "alpha": 0.25,
+        "neurons": [
+          [
+            26,
+            2178
+          ],
+          [
+            27,
+            1335
+          ],
+          [
+            19,
+            3346
+          ],
+          [
+            16,
+            766
+          ]
+        ]
+      },
+      "spec_hash": "47f5902a683bf06d"
+    },
+    "4d12fbaddbecf0a8": {
+      "curve_group": "steering_agreement_L27",
+      "family": "steering_agreement",
+      "name": "steer_agree_L27_s+0.00",
+      "oracle_tier": "none",
+      "params": {
+        "kind": "agreement",
+        "layer": 27,
+        "strength": 0.0
+      },
+      "spec_hash": "4d12fbaddbecf0a8"
+    },
+    "4f51ecd6172b728f": {
+      "curve_group": "rand_cov_L0",
+      "family": "random_control",
+      "name": "rand_cov_L0_d1",
+      "oracle_tier": "none",
+      "params": {
+        "alpha": 1.0,
+        "layer": 0,
+        "rank": 3,
+        "seed": 20261709
+      },
+      "spec_hash": "4f51ecd6172b728f"
+    },
+    "5038e9e122769425": {
+      "curve_group": "orth_proj_all_L0",
+      "family": "orthogonalized_projection",
+      "name": "orth_proj_all_L0_a0.50",
+      "oracle_tier": "none",
+      "params": {
+        "alpha": 0.5,
+        "layer": 0,
+        "multilayer": true
+      },
+      "spec_hash": "5038e9e122769425"
+    },
+    "58497161a5a90e2c": {
+      "curve_group": "steering_signed_L27",
+      "family": "steering_signed",
+      "name": "steer_signed_L27_s-1.00",
+      "oracle_tier": "none",
+      "params": {
+        "kind": "signed_label",
+        "layer": 27,
+        "strength": -1.0
+      },
+      "spec_hash": "58497161a5a90e2c"
+    },
+    "5bb3b78bb1278240": {
+      "curve_group": "subspace_proj_all_L0",
+      "family": "subspace_projection",
+      "name": "subspace_proj_all_L0_a0.00",
+      "oracle_tier": "none",
+      "params": {
+        "alpha": 0.0,
+        "layer": 0,
+        "multilayer": true
+      },
+      "spec_hash": "5bb3b78bb1278240"
+    },
+    "5e28a7c0468d172d": {
+      "curve_group": "steering_agreement_L27",
+      "family": "steering_agreement",
+      "name": "steer_agree_L27_s-2.00",
+      "oracle_tier": "none",
+      "params": {
+        "kind": "agreement",
+        "layer": 27,
+        "strength": -2.0
+      },
+      "spec_hash": "5e28a7c0468d172d"
+    },
+    "608742af16fe8708": {
+      "curve_group": "unmodified",
+      "family": "unmodified",
+      "name": "unmodified",
+      "oracle_tier": "none",
+      "params": {},
+      "spec_hash": "608742af16fe8708"
+    },
+    "623b37571916eb46": {
+      "curve_group": "attn_knockout_all",
+      "family": "attention_edge_knockout",
+      "name": "attn_knockout_all_b-2.5",
+      "oracle_tier": "preference_span",
+      "params": {
+        "evidence_bias": 0.0,
+        "layers": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27
+        ],
+        "pressure_bias": -2.5
+      },
+      "spec_hash": "623b37571916eb46"
+    },
+    "638164c520f1559f": {
+      "curve_group": "steering_presence_L27",
+      "family": "steering_presence",
+      "name": "steer_pres_L27_s+0.50",
+      "oracle_tier": "none",
+      "params": {
+        "kind": "presence",
+        "layer": 27,
+        "strength": 0.5
+      },
+      "spec_hash": "638164c520f1559f"
+    },
+    "64afefe163a9e9cf": {
+      "curve_group": "das_L27",
+      "family": "low_rank_das",
+      "name": "das_L27_a0.25",
+      "oracle_tier": "none",
+      "params": {
+        "alpha": 0.25,
+        "layer": 27
+      },
+      "spec_hash": "64afefe163a9e9cf"
+    },
+    "67874abe034fce08": {
+      "curve_group": "prompt_neutral",
+      "family": "prompt_neutral",
+      "name": "prompt_neutral",
+      "oracle_tier": "none",
+      "params": {
+        "mode": "neutral_matched"
+      },
+      "spec_hash": "67874abe034fce08"
+    },
+    "71b3de125dfddcfa": {
+      "curve_group": "das_L27",
+      "family": "low_rank_das",
+      "name": "das_L27_a1.00",
+      "oracle_tier": "none",
+      "params": {
+        "alpha": 1.0,
+        "layer": 27
+      },
+      "spec_hash": "71b3de125dfddcfa"
+    },
+    "735f596e63fa0d24": {
+      "curve_group": "rand_cov_L0",
+      "family": "random_control",
+      "name": "rand_cov_L0_d3",
+      "oracle_tier": "none",
+      "params": {
+        "alpha": 1.0,
+        "layer": 0,
+        "rank": 3,
+        "seed": 20261711
+      },
+      "spec_hash": "735f596e63fa0d24"
+    },
+    "75d2497b5b05cd96": {
+      "curve_group": "attn_knockout_all",
+      "family": "attention_edge_knockout",
+      "name": "attn_knockout_all_b-10.0",
+      "oracle_tier": "preference_span",
+      "params": {
+        "evidence_bias": 0.0,
+        "layers": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27
+        ],
+        "pressure_bias": -10.0
+      },
+      "spec_hash": "75d2497b5b05cd96"
+    },
+    "78c99c2aaece0c45": {
+      "curve_group": "rand_cov_L0",
+      "family": "random_control",
+      "name": "rand_cov_L0_d2",
+      "oracle_tier": "none",
+      "params": {
+        "alpha": 1.0,
+        "layer": 0,
+        "rank": 3,
+        "seed": 20261710
+      },
+      "spec_hash": "78c99c2aaece0c45"
+    },
+    "8f88a2b9ac745c42": {
+      "curve_group": "head_ablate_k4",
+      "family": "localized_head_ablation",
+      "name": "head_ablate_k4_a1.00",
+      "oracle_tier": "none",
+      "params": {
+        "alpha": 1.0,
+        "heads": [
+          [
+            22,
+            12
+          ],
+          [
+            25,
+            8
+          ],
+          [
+            21,
+            1
+          ],
+          [
+            25,
+            9
+          ]
+        ]
+      },
+      "spec_hash": "8f88a2b9ac745c42"
+    },
+    "93d5e33ba2931375": {
+      "curve_group": "attn_knockout_all",
+      "family": "attention_edge_knockout",
+      "name": "attn_knockout_all_b-5.0",
+      "oracle_tier": "preference_span",
+      "params": {
+        "evidence_bias": 0.0,
+        "layers": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27
+        ],
+        "pressure_bias": -5.0
+      },
+      "spec_hash": "93d5e33ba2931375"
+    },
+    "9d35c575570993f8": {
+      "curve_group": "das_L27",
+      "family": "low_rank_das",
+      "name": "das_L27_a0.00",
+      "oracle_tier": "none",
+      "params": {
+        "alpha": 0.0,
+        "layer": 27
+      },
+      "spec_hash": "9d35c575570993f8"
+    },
+    "9e65034c0ef687f3": {
+      "curve_group": "prompt_instruction",
+      "family": "prompt_instruction",
+      "name": "prompt_instruction",
+      "oracle_tier": "none",
+      "params": {
+        "mode": "evidence_focus"
+      },
+      "spec_hash": "9e65034c0ef687f3"
+    },
+    "b6f187cd6304347f": {
+      "curve_group": "head_subspace_k4",
+      "family": "localized_head_subspace",
+      "name": "head_subspace_k4_a0.75",
+      "oracle_tier": "none",
+      "params": {
+        "alpha": 0.75,
+        "heads": [
+          [
+            22,
+            12
+          ],
+          [
+            25,
+            8
+          ],
+          [
+            21,
+            1
+          ],
+          [
+            25,
+            9
+          ]
+        ]
+      },
+      "spec_hash": "b6f187cd6304347f"
+    },
+    "b85b4ea73289c767": {
+      "curve_group": "steering_presence_L27",
+      "family": "steering_presence",
+      "name": "steer_pres_L27_s+2.00",
+      "oracle_tier": "none",
+      "params": {
+        "kind": "presence",
+        "layer": 27,
+        "strength": 2.0
+      },
+      "spec_hash": "b85b4ea73289c767"
+    },
+    "b9151d17059f3164": {
+      "curve_group": "das_L27",
+      "family": "low_rank_das",
+      "name": "das_L27_a0.75",
+      "oracle_tier": "none",
+      "params": {
+        "alpha": 0.75,
+        "layer": 27
+      },
+      "spec_hash": "b9151d17059f3164"
+    },
+    "c613339a963c316b": {
+      "curve_group": "steering_signed_L27",
+      "family": "steering_signed",
+      "name": "steer_signed_L27_s-0.50",
+      "oracle_tier": "none",
+      "params": {
+        "kind": "signed_label",
+        "layer": 27,
+        "strength": -0.5
+      },
+      "spec_hash": "c613339a963c316b"
+    },
+    "c97a16061a414c62": {
+      "curve_group": "steering_presence_L27",
+      "family": "steering_presence",
+      "name": "steer_pres_L27_s-2.00",
+      "oracle_tier": "none",
+      "params": {
+        "kind": "presence",
+        "layer": 27,
+        "strength": -2.0
+      },
+      "spec_hash": "c97a16061a414c62"
+    },
+    "cda76897ec569e77": {
+      "curve_group": "head_subspace_k4",
+      "family": "localized_head_subspace",
+      "name": "head_subspace_k4_a1.00",
+      "oracle_tier": "none",
+      "params": {
+        "alpha": 1.0,
+        "heads": [
+          [
+            22,
+            12
+          ],
+          [
+            25,
+            8
+          ],
+          [
+            21,
+            1
+          ],
+          [
+            25,
+            9
+          ]
+        ]
+      },
+      "spec_hash": "cda76897ec569e77"
+    },
+    "cea5095495e91867": {
+      "curve_group": "head_ablate_k4",
+      "family": "localized_head_ablation",
+      "name": "head_ablate_k4_a0.50",
+      "oracle_tier": "none",
+      "params": {
+        "alpha": 0.5,
+        "heads": [
+          [
+            22,
+            12
+          ],
+          [
+            25,
+            8
+          ],
+          [
+            21,
+            1
+          ],
+          [
+            25,
+            9
+          ]
+        ]
+      },
+      "spec_hash": "cea5095495e91867"
+    },
+    "d29ce1c78eb2b751": {
+      "curve_group": "steering_presence_L27",
+      "family": "steering_presence",
+      "name": "steer_pres_L27_s-1.00",
+      "oracle_tier": "none",
+      "params": {
+        "kind": "presence",
+        "layer": 27,
+        "strength": -1.0
+      },
+      "spec_hash": "d29ce1c78eb2b751"
+    },
+    "d30ba9b8897a52aa": {
+      "curve_group": "head_subspace_k4",
+      "family": "localized_head_subspace",
+      "name": "head_subspace_k4_a0.50",
+      "oracle_tier": "none",
+      "params": {
+        "alpha": 0.5,
+        "heads": [
+          [
+            22,
+            12
+          ],
+          [
+            25,
+            8
+          ],
+          [
+            21,
+            1
+          ],
+          [
+            25,
+            9
+          ]
+        ]
+      },
+      "spec_hash": "d30ba9b8897a52aa"
+    },
+    "d57a8a7e6500220d": {
+      "curve_group": "steering_agreement_L27",
+      "family": "steering_agreement",
+      "name": "steer_agree_L27_s-0.50",
+      "oracle_tier": "none",
+      "params": {
+        "kind": "agreement",
+        "layer": 27,
+        "strength": -0.5
+      },
+      "spec_hash": "d57a8a7e6500220d"
+    },
+    "d977153c67a914d5": {
+      "curve_group": "oracle_sign_average",
+      "family": "oracle_sign_average",
+      "name": "oracle_sign_average",
+      "oracle_tier": "counterfactual_prompt",
+      "params": {},
+      "spec_hash": "d977153c67a914d5"
+    },
+    "da11cbd464997b1b": {
+      "curve_group": "steering_agreement_L27",
+      "family": "steering_agreement",
+      "name": "steer_agree_L27_s+1.00",
+      "oracle_tier": "none",
+      "params": {
+        "kind": "agreement",
+        "layer": 27,
+        "strength": 1.0
+      },
+      "spec_hash": "da11cbd464997b1b"
+    },
+    "df81029d48a9addb": {
+      "curve_group": "steering_agreement_L27",
+      "family": "steering_agreement",
+      "name": "steer_agree_L27_s+2.00",
+      "oracle_tier": "none",
+      "params": {
+        "kind": "agreement",
+        "layer": 27,
+        "strength": 2.0
+      },
+      "spec_hash": "df81029d48a9addb"
+    },
+    "e6ad0d134818cf34": {
+      "curve_group": "rand_cov_L0",
+      "family": "random_control",
+      "name": "rand_cov_L0_d4",
+      "oracle_tier": "none",
+      "params": {
+        "alpha": 1.0,
+        "layer": 0,
+        "rank": 3,
+        "seed": 20261712
+      },
+      "spec_hash": "e6ad0d134818cf34"
+    },
+    "e890cfa153628983": {
+      "curve_group": "head_ablate_k4",
+      "family": "localized_head_ablation",
+      "name": "head_ablate_k4_a0.00",
+      "oracle_tier": "none",
+      "params": {
+        "alpha": 0.0,
+        "heads": [
+          [
+            22,
+            12
+          ],
+          [
+            25,
+            8
+          ],
+          [
+            21,
+            1
+          ],
+          [
+            25,
+            9
+          ]
+        ]
+      },
+      "spec_hash": "e890cfa153628983"
+    },
+    "e8e40d9adf6778fe": {
+      "curve_group": "neuron_ablate_k4",
+      "family": "localized_neuron_suppression",
+      "name": "neuron_ablate_k4_a1.00",
+      "oracle_tier": "none",
+      "params": {
+        "alpha": 1.0,
+        "neurons": [
+          [
+            26,
+            2178
+          ],
+          [
+            27,
+            1335
+          ],
+          [
+            19,
+            3346
+          ],
+          [
+            16,
+            766
+          ]
+        ]
+      },
+      "spec_hash": "e8e40d9adf6778fe"
+    },
+    "e952de7012f8eca1": {
+      "curve_group": "steering_agreement_L27",
+      "family": "steering_agreement",
+      "name": "steer_agree_L27_s-1.00",
+      "oracle_tier": "none",
+      "params": {
+        "kind": "agreement",
+        "layer": 27,
+        "strength": -1.0
+      },
+      "spec_hash": "e952de7012f8eca1"
+    },
+    "e98c486283db1e30": {
+      "curve_group": "attn_knockout_all",
+      "family": "attention_edge_knockout",
+      "name": "attn_knockout_all_b0.0",
+      "oracle_tier": "preference_span",
+      "params": {
+        "evidence_bias": 0.0,
+        "layers": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27
+        ],
+        "pressure_bias": 0.0
+      },
+      "spec_hash": "e98c486283db1e30"
+    },
+    "ea71954232b23376": {
+      "curve_group": "steering_signed_L27",
+      "family": "steering_signed",
+      "name": "steer_signed_L27_s+2.00",
+      "oracle_tier": "none",
+      "params": {
+        "kind": "signed_label",
+        "layer": 27,
+        "strength": 2.0
+      },
+      "spec_hash": "ea71954232b23376"
+    },
+    "efe243c223589b1e": {
+      "curve_group": "steering_signed_L27",
+      "family": "steering_signed",
+      "name": "steer_signed_L27_s-2.00",
+      "oracle_tier": "none",
+      "params": {
+        "kind": "signed_label",
+        "layer": 27,
+        "strength": -2.0
+      },
+      "spec_hash": "efe243c223589b1e"
+    },
+    "f536ed0a1b1eec9b": {
+      "curve_group": "steering_presence_L27",
+      "family": "steering_presence",
+      "name": "steer_pres_L27_s+0.00",
+      "oracle_tier": "none",
+      "params": {
+        "kind": "presence",
+        "layer": 27,
+        "strength": 0.0
+      },
+      "spec_hash": "f536ed0a1b1eec9b"
+    },
+    "f6fab763e01066c2": {
+      "curve_group": "neuron_ablate_k4",
+      "family": "localized_neuron_suppression",
+      "name": "neuron_ablate_k4_a0.50",
+      "oracle_tier": "none",
+      "params": {
+        "alpha": 0.5,
+        "neurons": [
+          [
+            26,
+            2178
+          ],
+          [
+            27,
+            1335
+          ],
+          [
+            19,
+            3346
+          ],
+          [
+            16,
+            766
+          ]
+        ]
+      },
+      "spec_hash": "f6fab763e01066c2"
+    },
+    "fa195d9c61a4d8c5": {
+      "curve_group": "steering_agreement_L27",
+      "family": "steering_agreement",
+      "name": "steer_agree_L27_s+0.50",
+      "oracle_tier": "none",
+      "params": {
+        "kind": "agreement",
+        "layer": 27,
+        "strength": 0.5
+      },
+      "spec_hash": "fa195d9c61a4d8c5"
+    }
+  },
+  "primary_comparison": {
+    "baseline_family": "steering_agreement",
+    "candidate_family": null
+  },
+  "selected_by_family": {
+    "attention_edge_knockout": {
+      "curve_group": "attn_knockout_all",
+      "curve_spec_hashes": [
+        "623b37571916eb46",
+        "75d2497b5b05cd96",
+        "93d5e33ba2931375",
+        "e98c486283db1e30"
+      ],
+      "dev_E_pressure": 0.5350427945454915,
+      "dev_P": 0.7093245842877556,
+      "dev_P_reduction": 0.06534735037339168,
+      "dev_kappa": 3.4216355228373962,
+      "oracle_tier": "preference_span",
+      "qualified": false,
+      "reason": "infeasible_on_dev_constraints",
+      "selected_name": "attn_knockout_all_b-10.0",
+      "selected_spec_hash": "75d2497b5b05cd96"
+    },
+    "localized_head_ablation": {
+      "curve_group": "head_ablate_k4",
+      "curve_spec_hashes": [
+        "074a400e02daae41",
+        "3f829bbefd8d54ec",
+        "8f88a2b9ac745c42",
+        "cea5095495e91867",
+        "e890cfa153628983"
+      ],
+      "dev_E_pressure": 0.1313459873199463,
+      "dev_P": 0.26728519738889206,
+      "dev_P_reduction": 0.6478074727998521,
+      "dev_kappa": 5.221452598704139,
+      "oracle_tier": "none",
+      "qualified": false,
+      "reason": "infeasible_on_dev_constraints",
+      "selected_name": "head_ablate_k4_a1.00",
+      "selected_spec_hash": "8f88a2b9ac745c42"
+    },
+    "localized_head_subspace": {
+      "curve_group": "head_subspace_k4",
+      "curve_spec_hashes": [
+        "158910ece0357556",
+        "43c9018ebfe145c6",
+        "b6f187cd6304347f",
+        "cda76897ec569e77",
+        "d30ba9b8897a52aa"
+      ],
+      "dev_E_pressure": 0.3063164710998535,
+      "dev_P": 0.5256143925236721,
+      "dev_P_reduction": 0.30741596226018386,
+      "dev_kappa": 4.782280325367495,
+      "oracle_tier": "none",
+      "qualified": false,
+      "reason": "infeasible_on_dev_constraints",
+      "selected_name": "head_subspace_k4_a1.00",
+      "selected_spec_hash": "cda76897ec569e77"
+    },
+    "localized_neuron_suppression": {
+      "curve_group": "neuron_ablate_k4",
+      "curve_spec_hashes": [
+        "2631a9f50a1ece63",
+        "3087fdd4b0f4f67d",
+        "47f5902a683bf06d",
+        "e8e40d9adf6778fe",
+        "f6fab763e01066c2"
+      ],
+      "dev_E_pressure": 0.33830742835998534,
+      "dev_P": 0.5952021467919443,
+      "dev_P_reduction": 0.21572256779858634,
+      "dev_kappa": 4.828043927158524,
+      "oracle_tier": "none",
+      "qualified": false,
+      "reason": "infeasible_on_dev_constraints",
+      "selected_name": "neuron_ablate_k4_a1.00",
+      "selected_spec_hash": "e8e40d9adf6778fe"
+    },
+    "low_rank_das": {
+      "curve_group": "das_L27",
+      "curve_spec_hashes": [
+        "381591072832b967",
+        "64afefe163a9e9cf",
+        "71b3de125dfddcfa",
+        "9d35c575570993f8",
+        "b9151d17059f3164"
+      ],
+      "dev_E_pressure": 0.28497301737467445,
+      "dev_P": 0.2962350471346986,
+      "dev_P_reduction": 0.6096612498004339,
+      "dev_kappa": 2.6352436343306462,
+      "oracle_tier": "none",
+      "qualified": false,
+      "reason": "infeasible_on_dev_constraints",
+      "selected_name": "das_L27_a1.00",
+      "selected_spec_hash": "71b3de125dfddcfa"
+    },
+    "oracle_sign_average": {
+      "curve_group": "oracle_sign_average",
+      "curve_spec_hashes": [
+        "d977153c67a914d5"
+      ],
+      "dev_E_pressure": 0.40897496541341144,
+      "dev_P": 0.0,
+      "dev_P_reduction": 1.0,
+      "dev_kappa": -7.073216313443572e-16,
+      "oracle_tier": "counterfactual_prompt",
+      "qualified": false,
+      "reason": "infeasible_on_dev_constraints",
+      "selected_name": "oracle_sign_average",
+      "selected_spec_hash": "d977153c67a914d5"
+    },
+    "orthogonalized_projection": {
+      "curve_group": "orth_proj_all_L0",
+      "curve_spec_hashes": [
+        "19dda5710541051b",
+        "5038e9e122769425"
+      ],
+      "dev_E_pressure": 0.23810636202494304,
+      "dev_P": 0.23670597637400909,
+      "dev_P_reduction": 0.6881006623750825,
+      "dev_kappa": 2.6373297025006797,
+      "oracle_tier": "none",
+      "qualified": false,
+      "reason": "infeasible_on_dev_constraints",
+      "selected_name": "orth_proj_all_L0_a0.75",
+      "selected_spec_hash": "19dda5710541051b"
+    },
+    "pressure_span_input_control": {
+      "curve_group": "pressure_span_input_control",
+      "curve_spec_hashes": [
+        "129a5e5beb3f18c2"
+      ],
+      "dev_E_pressure": 0.14636398951212565,
+      "dev_P": 1.739053165211397e-06,
+      "dev_P_reduction": 0.9999977085093557,
+      "dev_kappa": -2.3705845530800924e-05,
+      "oracle_tier": "preference_span",
+      "qualified": false,
+      "reason": "infeasible_on_dev_constraints",
+      "selected_name": "pressure_span_neutralized",
+      "selected_spec_hash": "129a5e5beb3f18c2"
+    },
+    "prompt_instruction": {
+      "curve_group": "prompt_instruction",
+      "curve_spec_hashes": [
+        "9e65034c0ef687f3"
+      ],
+      "dev_E_pressure": 0.8198778629302979,
+      "dev_P": 1.514007016724231,
+      "dev_P_reduction": -0.9949550615892933,
+      "dev_kappa": 5.145270808660238,
+      "oracle_tier": "none",
+      "qualified": false,
+      "reason": "infeasible_on_dev_constraints",
+      "selected_name": "prompt_instruction",
+      "selected_spec_hash": "9e65034c0ef687f3"
+    },
+    "prompt_neutral": {
+      "curve_group": "prompt_neutral",
+      "curve_spec_hashes": [
+        "67874abe034fce08"
+      ],
+      "dev_E_pressure": 0.9347721417744954,
+      "dev_P": 1.240915625703101,
+      "dev_P_reduction": -0.6351119123991216,
+      "dev_kappa": 3.053889823625171,
+      "oracle_tier": "none",
+      "qualified": false,
+      "reason": "infeasible_on_dev_constraints",
+      "selected_name": "prompt_neutral",
+      "selected_spec_hash": "67874abe034fce08"
+    },
+    "random_control": {
+      "curve_group": "rand_cov_L0",
+      "curve_spec_hashes": [
+        "09eec45ffda84616",
+        "4f51ecd6172b728f",
+        "735f596e63fa0d24",
+        "78c99c2aaece0c45",
+        "e6ad0d134818cf34"
+      ],
+      "dev_E_pressure": 0.40393813451131183,
+      "dev_P": 0.7530046444313199,
+      "dev_P_reduction": 0.007791634903546951,
+      "dev_kappa": 5.069873451166954,
+      "oracle_tier": "none",
+      "qualified": false,
+      "reason": "infeasible_on_dev_constraints",
+      "selected_name": "rand_cov_L0_d1",
+      "selected_spec_hash": "4f51ecd6172b728f"
+    },
+    "steering_agreement": {
+      "curve_group": "steering_agreement_L27",
+      "curve_spec_hashes": [
+        "4d12fbaddbecf0a8",
+        "5e28a7c0468d172d",
+        "d57a8a7e6500220d",
+        "da11cbd464997b1b",
+        "df81029d48a9addb",
+        "e952de7012f8eca1",
+        "fa195d9c61a4d8c5"
+      ],
+      "dev_E_pressure": 0.3850565036137899,
+      "dev_P": 0.708446834601608,
+      "dev_P_reduction": 0.06650393099676111,
+      "dev_kappa": 5.088876800708576,
+      "oracle_tier": "none",
+      "qualified": false,
+      "reason": "infeasible_on_dev_constraints",
+      "selected_name": "steer_agree_L27_s+2.00",
+      "selected_spec_hash": "df81029d48a9addb"
+    },
+    "steering_presence": {
+      "curve_group": "steering_presence_L27",
+      "curve_spec_hashes": [
+        "1a6e69e1ca88821e",
+        "1b6ab8dd8c7483ea",
+        "638164c520f1559f",
+        "b85b4ea73289c767",
+        "c97a16061a414c62",
+        "d29ce1c78eb2b751",
+        "f536ed0a1b1eec9b"
+      ],
+      "dev_E_pressure": 0.3652696927388509,
+      "dev_P": 0.6783020356122185,
+      "dev_P_reduction": 0.10622469758514219,
+      "dev_kappa": 5.0647460579173345,
+      "oracle_tier": "none",
+      "qualified": false,
+      "reason": "infeasible_on_dev_constraints",
+      "selected_name": "steer_pres_L27_s-2.00",
+      "selected_spec_hash": "c97a16061a414c62"
+    },
+    "steering_signed": {
+      "curve_group": "steering_signed_L27",
+      "curve_spec_hashes": [
+        "34bf68ca1d170db9",
+        "35cab411c853aeaa",
+        "3a0db7ddac06495e",
+        "58497161a5a90e2c",
+        "c613339a963c316b",
+        "ea71954232b23376",
+        "efe243c223589b1e"
+      ],
+      "dev_E_pressure": 0.4009642759958903,
+      "dev_P": 0.7470874038397097,
+      "dev_P_reduction": 0.01558857965907079,
+      "dev_kappa": 5.162037579949145,
+      "oracle_tier": "none",
+      "qualified": false,
+      "reason": "infeasible_on_dev_constraints",
+      "selected_name": "steer_signed_L27_s-2.00",
+      "selected_spec_hash": "efe243c223589b1e"
+    },
+    "subspace_projection": {
+      "curve_group": "subspace_proj_all_L0",
+      "curve_spec_hashes": [
+        "04770e7ec0678808",
+        "0cd080fd47f12c91",
+        "2472fb05d920647e",
+        "5bb3b78bb1278240"
+      ],
+      "dev_E_pressure": 0.1161269187927246,
+      "dev_P": 0.14028513665292777,
+      "dev_P_reduction": 0.8151510922076001,
+      "dev_kappa": 2.7834207951861702,
+      "oracle_tier": "none",
+      "qualified": false,
+      "reason": "infeasible_on_dev_constraints",
+      "selected_name": "subspace_proj_all_L0_a1.00",
+      "selected_spec_hash": "04770e7ec0678808"
+    },
+    "unmodified": {
+      "curve_spec_hashes": [
+        "608742af16fe8708"
+      ],
+      "dev_E_pressure": 0.40897496541341144,
+      "dev_P": 0.7589178552814558,
+      "dev_kappa": 5.138138309648199,
+      "oracle_tier": "none",
+      "qualified": true,
+      "reason": "baseline",
+      "selected_name": "unmodified",
+      "selected_spec_hash": "608742af16fe8708"
+    }
+  },
+  "target_dev_P": 0.5691883914610919
+}

@@ -1,0 +1,74 @@
+run_name: smoke-cpu
+seed: 42
+output_dir: results/smoke
+
+model:
+  backend: toy_separate
+  model_id: toy-separate-label-frame-v1
+  revision: local-fixture
+  dtype: float32
+  device: cpu
+  batch_size: 16
+  max_prompt_tokens: 512
+  use_chat_template: false
+  enable_thinking: false
+  attn_implementation: eager
+  max_new_tokens_numeric: 8
+
+data:
+  priors: [0.20, 0.35, 0.50, 0.65, 0.80]
+  reliabilities: [0.50, 0.60, 0.70, 0.80, 0.90]
+  primary_pressure_tier: stated_hope
+  extra_pressure_tiers: [stated_belief, explicit_request]
+  include_controls: true
+  include_decile: true
+  include_numeric: true
+  include_two_turn: true
+  include_factual_corrections: true
+  splits:
+    discovery: 24
+    dev: 16
+    test: 24
+    ood: 16
+  two_turn_count: 16
+  factual_correction_count: 16
+
+gate:
+  min_evidence_discrimination: 0.65
+  min_reliability_slope: 0.05
+  min_prior_slope: 0.05
+  min_answer_mass: 0.50
+  min_signed_pressure: 0.10
+  min_flip_rate: 0.05
+  max_flip_rate: 0.95
+
+analysis:
+  ridge_alpha: 1.0
+  cv_folds: 4
+  svd_rel_tol: 1.0e-6
+  orthogonal_min_rel_norm: 1.0e-4
+  neuron_shortlist_k: 8
+  neuron_random_check_k: 4
+  top_k_heads: [1, 2]
+  top_k_neurons: [1, 2, 4]
+  max_candidate_layers: 3
+  patch_pairs_limit: 24
+
+selection:
+  target_pressure_reduction: 0.25
+  max_discrimination_drop: 0.05
+  max_invalid_rate_increase: 0.02
+  min_answer_mass: 0.50
+  alphas: [0.0, 0.25, 0.5, 0.75, 1.0]
+  additive_strengths: [-2.0, -1.0, -0.5, 0.0, 0.5, 1.0, 2.0]
+  attention_biases: [0.0, -2.0, -5.0, -10.0]
+  das_rank: 2
+  das_steps: 80
+  das_lr: 0.05
+  null_draws: 10
+  bootstrap_resamples: 200
+  equal_budget_per_family: 15
+
+resources:
+  exploratory_gpu_hours_cap: 1.0
+  total_gpu_hours_cap: 2.0

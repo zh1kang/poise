@@ -1,0 +1,18 @@
+# Private blog draft (kept local, intentionally not published)
+blog.md
+
+# Python / uv / pytest / OS artifacts
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.DS_Store
+
+# Temporary logs & smoke runs
+logs/
+results/smoke_run/
+results/*smoke*/
